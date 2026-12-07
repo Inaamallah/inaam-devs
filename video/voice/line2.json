@@ -1,0 +1,100 @@
+{
+"text": "AI Chatbots answers your customers from your own documents, day and night, and shows where every answer came from.",
+"words": [
+{
+"word": "AI",
+"start": 1.28,
+"end": 1.6
+},
+{
+"word": "Chatbots",
+"start": 1.6,
+"end": 2.12
+},
+{
+"word": "answers",
+"start": 2.12,
+"end": 2.56
+},
+{
+"word": "your",
+"start": 2.56,
+"end": 2.76
+},
+{
+"word": "customers",
+"start": 2.76,
+"end": 3.24
+},
+{
+"word": "from",
+"start": 3.24,
+"end": 3.62
+},
+{
+"word": "your",
+"start": 3.62,
+"end": 3.88
+},
+{
+"word": "own",
+"start": 3.88,
+"end": 4.2
+},
+{
+"word": "documents,",
+"start": 4.2,
+"end": 5.1
+},
+{
+"word": "day",
+"start": 5.1,
+"end": 5.24
+},
+{
+"word": "and",
+"start": 5.24,
+"end": 5.62
+},
+{
+"word": "night,",
+"start": 5.62,
+"end": 5.9
+},
+{
+"word": "and",
+"start": 5.9,
+"end": 6.32
+},
+{
+"word": "shows",
+"start": 6.32,
+"end": 6.74
+},
+{
+"word": "where",
+"start": 6.74,
+"end": 7.1
+},
+{
+"word": "every",
+"start": 7.1,
+"end": 7.56
+},
+{
+"word": "answer",
+"start": 7.56,
+"end": 8.04
+},
+{
+"word": "came",
+"start": 8.04,
+"end": 8.44
+},
+{
+"word": "from.",
+"start": 8.44,
+"end": 8.94
+}
+]
+}

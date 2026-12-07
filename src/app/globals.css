@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Contrast checked (WCAG): ink/paper 16.7, ink-2/paper 6.9, signal-deep/paper 5.8,
+ * ink/signal 14.2, signal/night 14.6, fog-2/night 7.5. Never put paper-coloured text on signal.
+ */
+@theme {
+  --color-paper: #f4f2ed;
+  --color-paper-2: #e9e6de;
+  --color-ink: #121214;
+  --color-ink-2: #55534e;
+  --color-line: rgb(18 18 20 / 0.12);
+  --color-night: #0e0f12;
+  --color-night-2: #17191e;
+  --color-night-line: rgb(255 255 255 / 0.1);
+  --color-fog: #edebe5;
+  --color-fog-2: #a4a29b;
+  --color-signal: #c8f03c;
+  --color-signal-deep: #4d6600;
+  --color-warn: #9a3b12;
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-display: var(--font-instrument), ui-serif, Georgia, serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .on-night :focus-visible {
+    outline-color: var(--color-signal);
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-x {
+      padding-inline: 2rem;
+    }
+  }
+
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 0.98;
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(circle at 1px 1px, rgb(18 18 20 / 0.13) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+  .dot-grid-night {
+    background-image: radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.08) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/*
+ * Motion: content is visible without JS. Elements start hidden only when the inline script
+ * has added html.js, until GSAP takes over (html.motion-ready) after hydration. A 3s safety net
+ * (html.motion-off) shows everything if GSAP never runs.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.motion-off):not(.motion-ready) [data-reveal] {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  html.js:not(.motion-off):not(.motion-ready) [data-split] {
+    visibility: hidden;
+  }
+  /* Above-the-fold entrance: pure CSS, starts on first paint, never waits for JS. */
+  [data-enter] {
+    animation: enter 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: var(--d, 0s);
+  }
+}
+@keyframes enter {
+  from {
+    opacity: 0.01;
+    transform: translateY(18px);
+  }
+}
+
+.typing-dot {
+  animation: typing 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes typing {
+  0%,
+  60%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot {
+    animation: none;
+    opacity: 0.6;
+  }
+}

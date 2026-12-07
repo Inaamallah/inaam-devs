@@ -1,0 +1,90 @@
+{
+"text": "Every project starts from your own business problem, fits your tools and is tested before the launch.",
+"words": [
+{
+"word": "Every",
+"start": 1.12,
+"end": 1.36
+},
+{
+"word": "project",
+"start": 1.36,
+"end": 1.8
+},
+{
+"word": "starts",
+"start": 1.8,
+"end": 2.16
+},
+{
+"word": "from",
+"start": 2.16,
+"end": 2.4
+},
+{
+"word": "your",
+"start": 2.4,
+"end": 2.62
+},
+{
+"word": "own",
+"start": 2.62,
+"end": 2.92
+},
+{
+"word": "business",
+"start": 2.92,
+"end": 3.26
+},
+{
+"word": "problem,",
+"start": 3.26,
+"end": 4.02
+},
+{
+"word": "fits",
+"start": 4.02,
+"end": 4.16
+},
+{
+"word": "your",
+"start": 4.16,
+"end": 4.42
+},
+{
+"word": "tools",
+"start": 4.42,
+"end": 4.84
+},
+{
+"word": "and",
+"start": 4.84,
+"end": 5.1
+},
+{
+"word": "is",
+"start": 5.1,
+"end": 5.22
+},
+{
+"word": "tested",
+"start": 5.22,
+"end": 5.68
+},
+{
+"word": "before",
+"start": 5.68,
+"end": 6.22
+},
+{
+"word": "the",
+"start": 6.22,
+"end": 6.56
+},
+{
+"word": "launch.",
+"start": 6.56,
+"end": 7.24
+}
+]
+}

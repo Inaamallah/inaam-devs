@@ -1,0 +1,176 @@
+{
+ "fps": 30,
+ "total": 49.233333333333334,
+ "scenes": [
+  {
+   "from": 0.0,
+   "dur": 9.333333333333334
+  },
+  {
+   "from": 9.333333333333334,
+   "dur": 7.533333333333333
+  },
+  {
+   "from": 16.866666666666667,
+   "dur": 7.533333333333333
+  },
+  {
+   "from": 24.4,
+   "dur": 9.233333333333333
+  },
+  {
+   "from": 33.63333333333333,
+   "dur": 6.633333333333334
+  },
+  {
+   "from": 40.266666666666666,
+   "dur": 8.966666666666667
+  }
+ ],
+ "voice": [
+  {
+   "file": "voice/line1.wav",
+   "at": 0.8,
+   "dur": 8.07
+  },
+  {
+   "file": "voice/line2.wav",
+   "at": 9.8833,
+   "dur": 6.52
+  },
+  {
+   "file": "voice/line3.wav",
+   "at": 17.4167,
+   "dur": 6.53
+  },
+  {
+   "file": "voice/line4.wav",
+   "at": 24.95,
+   "dur": 8.23
+  },
+  {
+   "file": "voice/line5.wav",
+   "at": 34.1833,
+   "dur": 5.63
+  },
+  {
+   "file": "voice/line6.wav",
+   "at": 40.8167,
+   "dur": 5.22
+  }
+ ],
+ "cues": [
+  {
+   "line": 0,
+   "chunk": 0,
+   "start": 0.94,
+   "end": 3.18,
+   "text": "Slow replies lose customers,"
+  },
+  {
+   "line": 0,
+   "chunk": 1,
+   "start": 3.18,
+   "end": 5.94,
+   "text": "and repetitive work eats your team's day."
+  },
+  {
+   "line": 0,
+   "chunk": 2,
+   "start": 5.94,
+   "end": 8.87,
+   "text": "I'm Inaam, and I build AI that fixes both."
+  },
+  {
+   "line": 1,
+   "chunk": 0,
+   "start": 9.943,
+   "end": 11.743,
+   "text": "AI chatbots answer your customers"
+  },
+  {
+   "line": 1,
+   "chunk": 1,
+   "start": 11.743,
+   "end": 14.363,
+   "text": "from your own documents, day and night,"
+  },
+  {
+   "line": 1,
+   "chunk": 2,
+   "start": 14.363,
+   "end": 16.403,
+   "text": "and show where every answer came from."
+  },
+  {
+   "line": 2,
+   "chunk": 0,
+   "start": 17.457,
+   "end": 19.057,
+   "text": "AI agents go further:"
+  },
+  {
+   "line": 2,
+   "chunk": 1,
+   "start": 19.057,
+   "end": 21.517,
+   "text": "they read an enquiry, qualify the lead,"
+  },
+  {
+   "line": 2,
+   "chunk": 2,
+   "start": 21.517,
+   "end": 23.947,
+   "text": "update your CRM and draft the follow-up."
+  },
+  {
+   "line": 3,
+   "chunk": 0,
+   "start": 24.92,
+   "end": 25.98,
+   "text": "Need something bigger?"
+  },
+  {
+   "line": 3,
+   "chunk": 1,
+   "start": 25.98,
+   "end": 29.38,
+   "text": "I build custom AI software around the way you work,"
+  },
+  {
+   "line": 3,
+   "chunk": 2,
+   "start": 29.38,
+   "end": 33.18,
+   "text": "and fast, modern websites that turn visitors into enquiries."
+  },
+  {
+   "line": 4,
+   "chunk": 0,
+   "start": 34.143,
+   "end": 37.023,
+   "text": "Every project starts from your business problem,"
+  },
+  {
+   "line": 4,
+   "chunk": 1,
+   "start": 37.023,
+   "end": 39.813,
+   "text": "fits your tools, and is tested before launch."
+  },
+  {
+   "line": 5,
+   "chunk": 0,
+   "start": 40.517,
+   "end": 44.017,
+   "text": "Tell me where your business loses time or customers."
+  },
+  {
+   "line": 5,
+   "chunk": 1,
+   "start": 44.017,
+   "end": 46.037,
+   "text": "Let's discuss your project."
+  }
+ ]
+}

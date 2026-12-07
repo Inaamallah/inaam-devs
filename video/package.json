@@ -1,0 +1,25 @@
+{
+  "name": "inaam-intro-video",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Intro video for the website (voice-over, captions, music), rendered with Remotion.",
+  "scripts": {
+    "audio": "python scripts/audio.py voice && node scripts/make-music.mjs && python scripts/audio.py mix",
+    "music": "node scripts/make-music.mjs && python scripts/audio.py mix",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Intro ../public/video/intro.mp4 --codec=h264 --crf=26 --pixel-format=yuv420p",
+    "render:square": "remotion render src/index.ts IntroSquare out/intro-square.mp4 --codec=h264 --crf=24",
+    "poster": "remotion still src/index.ts Intro ../public/video/intro-poster.jpg --frame=255 --image-format=jpeg --jpeg-quality=82"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
