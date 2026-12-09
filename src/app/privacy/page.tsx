@@ -36,7 +36,10 @@ export default function Privacy() {
         </section>
         <section>
           <h2>Cookies and tracking</h2>
-          <p>This site sets no advertising or tracking cookies. Standard server logs (such as IP address and page requested) are kept by the hosting provider for security.</p>
+          <p>
+            This site uses Google Tag Manager to measure visits (pages viewed and where visitors come from). Google may set cookies or collect anonymous usage data for this. I
+            don&apos;t use it for advertising. Standard server logs (such as IP address and page requested) are also kept by the hosting provider for security.
+          </p>
         </section>
       </div>
       <PageReady />
