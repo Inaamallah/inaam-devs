@@ -16,7 +16,7 @@ export const site = {
     "Inaam builds custom AI agents, chatbots, AI software and websites for small businesses and startups: assistants that answer customers, qualify leads and run repetitive workflows, and fast websites that turn visitors into enquiries.",
   replyPromise: "I reply to every enquiry within 24 hours.",
   contact: {
-    email: "inaamallah554@gmail.com",
+    email: "inaam@inaamdevs.tech",
     linkedin: "https://www.linkedin.com/in/inaamallah/",
     github: "https://github.com/Inaamallah",
     whatsappDisplay: "+92 331 372 5487",

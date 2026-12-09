@@ -77,7 +77,7 @@ test("every internal link resolves", async ({ page, request }) => {
 test("contact links are correct", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator('a[href^="https://wa.me/923313725487"]').first()).toBeAttached();
-  await expect(page.locator('a[href="mailto:inaamallah554@gmail.com"]').first()).toBeAttached();
+  await expect(page.locator('a[href="mailto:inaam@inaamdevs.tech"]').first()).toBeAttached();
   await expect(page.locator('a[href="https://www.linkedin.com/in/inaamallah/"]').first()).toBeAttached();
 });
 
