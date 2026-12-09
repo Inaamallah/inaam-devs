@@ -4,8 +4,9 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "How this website handles enquiries and demo conversations.",
+  description: "How InaamDevs handles contact-form enquiries and live demo conversations, which providers are involved, and what is not stored.",
   alternates: { canonical: "/privacy" },
+  openGraph: { url: "/privacy", title: "Privacy notice | InaamDevs" },
 };
 
 export default function Privacy() {

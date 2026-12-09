@@ -51,7 +51,7 @@ export function Projects() {
             </div>
           </div>
           <div className="mt-10">
-            <FlowDiagram flow={featured.flow} />
+            <FlowDiagram flow={featured.flow} stepHeading="h4" />
           </div>
         </article>
 

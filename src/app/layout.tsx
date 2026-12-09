@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Motion } from "@/components/motion/Motion";
 import { site } from "@/content/site";
+import { jsonLdHtml, siteGraph } from "@/content/structured-data";
 import "./globals.css";
 
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"], display: "swap" });
@@ -17,25 +18,25 @@ const instrument = Instrument_Serif({
   display: "swap",
 });
 
-const title = `${site.brand}: AI Agent & Chatbot Developer | AI software and websites for business`;
+/** Kept under ~60 characters so Google shows it in full. */
+const title = `AI Chatbot & Agent Developer for Small Businesses | ${site.brand}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: title, template: `%s | ${site.brand}` },
-  description: site.description,
+  description: site.metaDescription,
   applicationName: site.brand,
   authors: [{ name: site.fullName, url: site.contact.linkedin }],
-  keywords: ["AI agent developer", "AI chatbot developer", "RAG chatbot", "LangGraph", "WhatsApp chatbot", "AI automation", "custom AI assistant", "AI software development", "custom website design", "Next.js developer"],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
     siteName: site.brand,
     title,
-    description: site.description,
+    description: site.metaDescription,
     locale: "en_US",
   },
-  twitter: { card: "summary_large_image", title, description: site.description },
+  twitter: { card: "summary_large_image", title, description: site.metaDescription },
   robots: { index: true, follow: true },
 };
 
@@ -52,38 +53,12 @@ const jsFlag = `document.documentElement.classList.add('js');setTimeout(function
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-KHKJF2C4";
 const gtagInit = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`;
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: site.brand,
-  url: site.url,
-  description: site.description,
-  areaServed: "Worldwide",
-  address: { "@type": "PostalAddress", addressLocality: "Karachi", addressCountry: "PK" },
-  email: site.contact.email,
-  founder: {
-    "@type": "Person",
-    name: site.fullName,
-    jobTitle: site.role,
-    sameAs: [site.contact.linkedin, site.contact.github],
-  },
-  knowsAbout: ["AI agents", "Chatbots", "Retrieval-augmented generation", "LangGraph", "LangChain", "FastAPI", "Workflow automation", "Web development", "Next.js", "Website design"],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Services",
-    itemListElement: ["AI chatbots", "AI agents and workflow automation", "Custom AI software development", "Custom website design"].map((name) => ({
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name },
-    })),
-  },
-};
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geist.variable} ${geistMono.variable} ${instrument.variable} antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(siteGraph()) }} />
       </head>
       <body className="min-h-dvh">
         <Script id="gtag-init" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: gtagInit }} />

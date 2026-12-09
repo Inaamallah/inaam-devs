@@ -8,6 +8,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { Pill } from "@/components/ui/primitives";
 import { FlowDiagram } from "@/components/work/FlowDiagram";
 import { projects } from "@/content/projects";
+import { caseStudyGraph, jsonLdHtml } from "@/content/structured-data";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
@@ -18,10 +19,11 @@ export async function generateMetadata(props: PageProps<"/work/[slug]">): Promis
   const p = projects.find((x) => x.slug === slug);
   if (!p) return {};
   return {
-    title: `${p.name}: ${p.kind}`,
-    description: p.oneLiner,
+    title: p.seo.title,
+    description: p.seo.description,
     alternates: { canonical: `/work/${p.slug}` },
-    openGraph: { title: `${p.name}: case study`, description: p.oneLiner, url: `/work/${p.slug}` },
+    openGraph: { type: "article", title: `${p.name}: case study`, description: p.seo.description, url: `/work/${p.slug}` },
+    twitter: { card: "summary_large_image", title: `${p.name}: case study`, description: p.seo.description },
   };
 }
 
@@ -34,6 +36,7 @@ export default async function CaseStudy(props: PageProps<"/work/[slug]">) {
 
   return (
     <article className="pt-28 md:pt-36">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(caseStudyGraph(p)) }} />
       <header className="container-x">
         <Link href="/#projects" className="inline-flex items-center gap-2 text-sm text-ink-2 hover:text-ink">
           <ArrowLeft aria-hidden className="size-4" /> All projects

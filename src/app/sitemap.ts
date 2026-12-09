@@ -2,10 +2,22 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 
+/** Bump when the content of the page changes; Google uses lastmod only when it's accurate. */
+const updated = {
+  home: "2026-12-09",
+  work: "2026-12-09",
+  privacy: "2026-12-09",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: site.url, changeFrequency: "monthly", priority: 1 },
-    ...projects.map((p) => ({ url: `${site.url}/work/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
-    { url: `${site.url}/privacy`, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${site.url}/`, lastModified: updated.home, changeFrequency: "monthly", priority: 1 },
+    ...projects.map((p) => ({
+      url: `${site.url}/work/${p.slug}`,
+      lastModified: updated.work,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    { url: `${site.url}/privacy`, lastModified: updated.privacy, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

@@ -11,6 +11,8 @@ export type Project = {
   label: "University project" | "Personal build" | "In progress";
   kind: string;
   oneLiner: string;
+  /** Search-result title (the " | InaamDevs" suffix is added by the layout template) and meta description. */
+  seo: { title: string; description: string };
   problem: string;
   solution: string;
   features: string[];
@@ -31,6 +33,11 @@ export const projects: Project[] = [
     label: "University project",
     kind: "RAG chatbot · Knowledge assistant",
     oneLiner: "A chatbot that answers questions about Bahria University from its entire public website, with sources.",
+    seo: {
+      title: "RAG Chatbot Case Study: BU InfoBot (1.00 Faithfulness)",
+      description:
+        "How I built a bilingual RAG chatbot over 13,035 chunks of a university website: pgvector, reranking, answer checks and DeepEval scores, weak spots included.",
+    },
     problem:
       "Prospective students and parents ask the same questions about fees, deadlines, programmes, eligibility and contacts. The answers exist, but they're spread across thousands of web pages and PDFs on two university websites, many of them merit lists, notices and scanned documents.",
     solution:
@@ -78,6 +85,11 @@ export const projects: Project[] = [
     label: "Personal build",
     kind: "Tool-using AI agent",
     oneLiner: "A shopping agent that searches a product database and places orders by itself, with guardrails.",
+    seo: {
+      title: "AI Shopping Agent Case Study: Bazaar Cart",
+      description:
+        "A ReAct agent that searches products with SQL and checks stock before checkout. Architecture, guardrails, limits and a live demo you can try.",
+    },
     problem:
       "Most \"AI assistants\" on stores can only talk. A customer who says \"two wireless mice under $50\" still has to search, filter and check out by hand.",
     solution:
@@ -111,6 +123,11 @@ export const projects: Project[] = [
     label: "Personal build",
     kind: "Document Q&A · Hybrid search",
     oneLiner: "Ask questions across research papers and get answers that cite the exact passage, or a refusal.",
+    seo: {
+      title: "Hybrid Search RAG Case Study: Scholar RAG",
+      description:
+        "Why semantic search misses acronyms and codes, and how BM25 + vector search, rank fusion and a cross-encoder fix it. Live demo and code.",
+    },
     problem:
       "Plain semantic search misses exact terms like acronyms and product codes, and long contexts make models lose details in the middle. Both lead to confident wrong answers.",
     solution:
@@ -143,6 +160,11 @@ export const projects: Project[] = [
     label: "Personal build",
     kind: "RAG over PDFs · FastAPI + React",
     oneLiner: "A chat page that answers questions about one PDF and cites the page each claim came from.",
+    seo: {
+      title: "Chat With a PDF: Document Q&A Case Study",
+      description:
+        "A FastAPI + React app that answers questions about one long PDF and cites the page for every claim. How it parses, retrieves and stays read-only.",
+    },
     problem:
       "Teams often need answers from one long document, like a policy, a contract or a manual, without anyone reading it end to end.",
     solution:

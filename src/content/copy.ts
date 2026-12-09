@@ -420,13 +420,13 @@ export const about = {
   title: "Hi, I'm Inaam.",
   paragraphs: [
     "I build AI agents and chatbots, plus the custom software and websites around them. The AI kind answers real questions from real documents, uses tools and hands off to a human when it should.",
-    "I'm studying for a BS in Artificial Intelligence at Bahria University, Karachi, and I work as an AI Engineer Intern at Genetech Solutions, where I build an AI agent that turns manual QA test journeys into automated runs on real Android devices.",
+    "I'm studying for a BS in Artificial Intelligence at Bahria University, Karachi, and I recently completed an AI Engineer internship at Genetech Solutions, where I built an AI agent that turns manual QA test journeys into automated runs on real Android devices.",
     "My largest project so far is an information chatbot for my university. It crawls the whole public website, PDFs included, answers with sources and gives a safe reply when the sources don't cover the question. I tested it with an independent AI judge, and that habit of measuring before launch is what I bring to client work.",
     "I take on a small number of projects at a time, so each one gets my full attention.",
   ],
   facts: [
     { label: "Based in", value: "Karachi, Pakistan · GMT+5" },
-    { label: "Currently", value: "AI Engineer Intern, Genetech Solutions" },
+    { label: "Internship", value: "AI Engineer Intern, Genetech Solutions (2026)" },
     { label: "Studying", value: "BS Artificial Intelligence, Bahria University" },
     { label: "Also", value: "Team Lead, Bahria University AI Club" },
   ],
