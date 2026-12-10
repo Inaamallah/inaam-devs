@@ -28,6 +28,7 @@ export function GET() {
     "",
     "## Service pages",
     `- [AI chatbots](${site.url}/services/ai-chatbots): custom chatbots that answer from your own content, with sources and human handoff`,
+    `- [AI agents](${site.url}/services/ai-agents): custom agents that qualify leads, update your tools and follow up, with approval before they act`,
     "",
     "## Case studies",
     ...work,
