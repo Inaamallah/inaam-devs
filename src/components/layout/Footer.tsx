@@ -37,6 +37,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/guides" className="hover:text-signal">
+                Guides
+              </Link>
+            </li>
+            <li>
               <Link href="/privacy" className="hover:text-signal">
                 Privacy
               </Link>
