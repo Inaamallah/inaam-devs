@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { guides } from "@/content/guides";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 
@@ -21,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     { url: `${site.url}/services/ai-chatbots`, lastModified: updated.services, changeFrequency: "monthly", priority: 0.9 },
     { url: `${site.url}/services/ai-agents`, lastModified: updated.services, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${site.url}/guides`, lastModified: guides[0].updated, changeFrequency: "monthly", priority: 0.6 },
+    ...guides.map((g) => ({ url: `${site.url}/guides/${g.slug}`, lastModified: g.updated, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${site.url}/privacy`, lastModified: updated.privacy, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

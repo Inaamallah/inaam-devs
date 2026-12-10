@@ -1,4 +1,5 @@
 import { SHOW_PRICES, services } from "@/content/copy";
+import { guides } from "@/content/guides";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 
@@ -29,6 +30,9 @@ export function GET() {
     "## Service pages",
     `- [AI chatbots](${site.url}/services/ai-chatbots): custom chatbots that answer from your own content, with sources and human handoff`,
     `- [AI agents](${site.url}/services/ai-agents): custom agents that qualify leads, update your tools and follow up, with approval before they act`,
+    "",
+    "## Guides",
+    ...guides.map((g) => `- [${g.title}](${site.url}/guides/${g.slug}): ${g.answer}`),
     "",
     "## Case studies",
     ...work,
