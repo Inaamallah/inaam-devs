@@ -2,20 +2,25 @@ import { Plus } from "lucide-react";
 import { SectionHeading } from "@/components/ui/primitives";
 import { faq } from "@/content/copy";
 
-/** Native <details>: accessible, works without JS, and searchable with the browser's find. */
-export function Faq() {
+type FaqContent = { eyebrow: string; title: string; items: readonly { q: string; a: string }[] };
+
+/**
+ * Native <details>: accessible, works without JS, and searchable with the browser's find.
+ * Defaults to the homepage FAQ; service pages pass their own questions.
+ */
+export function Faq({ content = faq }: { content?: FaqContent } = {}) {
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faq.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })),
+    mainEntity: content.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })),
   };
 
   return (
     <section id="faq" aria-labelledby="faq-title" className="border-t border-line py-20 md:py-28">
       <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-        <SectionHeading id="faq-title" eyebrow={faq.eyebrow} title={faq.title} />
+        <SectionHeading id="faq-title" eyebrow={content.eyebrow} title={content.title} />
         <div className="divide-y divide-line border-y border-line">
-          {faq.items.map((item) => (
+          {content.items.map((item) => (
             <details key={item.q} data-reveal className="group py-1">
               <summary className="flex min-h-14 items-center justify-between gap-6 py-4 text-left text-lg font-medium">
                 {item.q}
@@ -28,7 +33,7 @@ export function Faq() {
           ))}
         </div>
       </div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     </section>
   );
 }

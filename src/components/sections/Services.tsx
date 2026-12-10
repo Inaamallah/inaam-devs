@@ -15,6 +15,11 @@ const serviceForOffer: Record<Offer["id"], string> = {
   websites: "Custom website design",
 };
 
+/** Offers that have their own detail page. Add agents/software/websites here as those pages ship. */
+const pageForOffer: Partial<Record<Offer["id"], { href: string; label: string }>> = {
+  chatbots: { href: "/services/ai-chatbots", label: "Everything about AI chatbots" },
+};
+
 const iconForOffer = { chatbots: MessagesSquare, agents: Bot, software: CodeXml, websites: Globe } satisfies Record<Offer["id"], unknown>;
 
 export function Services() {
@@ -101,6 +106,12 @@ export function Services() {
             <div>
               <h3 className="display text-3xl md:text-4xl">{offer.title}</h3>
               <p className="mt-4 leading-relaxed text-ink-2">{offer.what}</p>
+              {pageForOffer[offer.id] && (
+                <Link href={pageForOffer[offer.id]!.href} className="mt-5 inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline">
+                  {pageForOffer[offer.id]!.label}
+                  <span aria-hidden>→</span>
+                </Link>
+              )}
             </div>
             <div>
               <p className="eyebrow mb-3 text-ink-2">What it can do</p>
@@ -144,7 +155,7 @@ export function Services() {
   );
 }
 
-function PackageCard({ pkg, offer, highlighted }: { pkg: Package; offer: Offer; highlighted: boolean }) {
+export function PackageCard({ pkg, offer, highlighted = false }: { pkg: Package; offer: Offer; highlighted?: boolean }) {
   const card = useRef<HTMLElement>(null);
 
   const onMove = (e: React.PointerEvent) => {
