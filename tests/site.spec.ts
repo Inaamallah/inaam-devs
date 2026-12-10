@@ -23,7 +23,7 @@ async function scrollThrough(page: Page) {
 test("home renders the core message with no console errors", async ({ page }) => {
   const errors = trackConsole(page);
   await page.goto("/");
-  await expect(page).toHaveTitle(/AI Agent & Chatbot Developer/);
+  await expect(page).toHaveTitle(/AI Chatbot & Agent Developer/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("AI agents and chatbots");
   for (const id of ["services", "demos", "projects", "process", "about", "contact", "faq"]) {
     await expect(page.locator(`#${id}`)).toHaveCount(1);

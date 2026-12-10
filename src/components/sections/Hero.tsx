@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Check } from "lucide-react";
 import { ButtonLink } from "@/components/ui/primitives";
 import { hero } from "@/content/copy";
+import { site } from "@/content/site";
 import { HeroAgentRun } from "./HeroAgentRun";
 
 const delay = (d: string) => ({ "--d": d }) as CSSProperties;
@@ -41,6 +42,10 @@ export function Hero() {
 
           <p data-enter style={delay("0.15s")} className="mt-6 max-w-xl text-[1.05rem] leading-relaxed text-ink-2 sm:text-lg md:text-xl">
             {hero.sub}
+          </p>
+
+          <p data-enter style={delay("0.2s")} className="mt-4 max-w-xl text-sm leading-relaxed text-ink-2">
+            {site.definition}
           </p>
 
           <div data-enter style={delay("0.25s")} className="mt-8 flex flex-col gap-3 xs:flex-row">
