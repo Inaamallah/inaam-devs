@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 /** Bump when the content of the page changes; Google uses lastmod only when it's accurate. */
 const updated = {
   home: "2026-12-09",
-  work: "2026-12-09",
+  work: "2026-12-10",
   services: "2026-12-10",
   privacy: "2026-12-09",
 };

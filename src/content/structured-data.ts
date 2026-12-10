@@ -6,6 +6,9 @@ import { SHOW_PRICES, services } from "@/content/copy";
 import type { Project } from "@/content/projects";
 import { site } from "@/content/site";
 
+/** Bump when case-study content changes. */
+const CASE_STUDIES_UPDATED = "2026-12-10";
+
 export const ids = {
   website: `${site.url}/#website`,
   business: `${site.url}/#business`,
@@ -98,6 +101,8 @@ export function caseStudyGraph(p: Project) {
         "@type": "TechArticle",
         "@id": `${url}#article`,
         headline: `${p.name}: ${p.kind}`,
+        ...(p.built ? { dateCreated: p.built.date } : {}),
+        dateModified: CASE_STUDIES_UPDATED,
         description: p.oneLiner,
         url,
         mainEntityOfPage: url,

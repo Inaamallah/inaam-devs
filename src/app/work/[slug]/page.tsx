@@ -8,6 +8,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { Pill } from "@/components/ui/primitives";
 import { FlowDiagram } from "@/components/work/FlowDiagram";
 import { projects } from "@/content/projects";
+import { site } from "@/content/site";
 import { caseStudyGraph, jsonLdHtml } from "@/content/structured-data";
 
 export function generateStaticParams() {
@@ -51,6 +52,11 @@ export default async function CaseStudy(props: PageProps<"/work/[slug]">) {
         <p data-enter style={{ "--d": "0.12s" } as CSSProperties} className="mt-6 max-w-2xl text-xl leading-relaxed text-ink-2">
           {p.oneLiner}
         </p>
+        {p.built && (
+          <p className="mt-4 font-mono text-xs text-ink-2">
+            Built <time dateTime={p.built.date}>{p.built.label}</time> · by {site.fullName}
+          </p>
+        )}
         <div data-enter style={{ "--d": "0.22s" } as CSSProperties} className="mt-8 flex flex-wrap gap-3">
           {p.links.map((l) =>
             l.href.startsWith("http") ? (
@@ -95,6 +101,22 @@ export default async function CaseStudy(props: PageProps<"/work/[slug]">) {
         </section>
       )}
 
+      {!p.evidence && p.facts && (
+        <section aria-labelledby="facts" className="container-x mt-16">
+          <h2 id="facts" className="eyebrow text-signal-deep">
+            At a glance
+          </h2>
+          <dl className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
+            {p.facts.map((f) => (
+              <div key={f.label} data-reveal className="rounded-2xl border border-line bg-paper-2/50 p-5">
+                <dt className="text-sm text-ink-2">{f.label}</dt>
+                <dd className="display mt-1 text-5xl">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       <div className="container-x mt-16 grid gap-12 border-t border-line pt-16 lg:grid-cols-2">
         <section aria-labelledby="problem">
           <h2 id="problem" className="eyebrow text-signal-deep">
@@ -124,6 +146,42 @@ export default async function CaseStudy(props: PageProps<"/work/[slug]">) {
           </div>
         </div>
       </section>
+
+      {p.decisions && (
+        <section aria-labelledby="decisions" className="container-x pt-16">
+          <h2 id="decisions" className="eyebrow text-signal-deep">
+            Design decisions
+          </h2>
+          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-ink-2">Why it&apos;s built this way, and what each choice protects against.</p>
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            {p.decisions.map((d) => (
+              <article key={d.title} data-reveal className="rounded-2xl border border-line p-6">
+                <h3 className="text-lg font-semibold tracking-tight">{d.title}</h3>
+                <p className="mt-2 leading-relaxed text-ink-2">{d.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {p.testing && (
+        <section aria-labelledby="testing" className="container-x pt-16">
+          <h2 id="testing" className="eyebrow text-signal-deep">
+            How it was tested
+          </h2>
+          <p className="mt-3 max-w-3xl text-lg leading-relaxed">{p.testing.summary}</p>
+          {p.testing.items.length > 0 && (
+            <ul className="mt-5 grid max-w-3xl gap-3">
+              {p.testing.items.map((t) => (
+                <li key={t} data-reveal className="flex gap-3 leading-relaxed text-ink-2">
+                  <Check aria-hidden className="mt-1 size-4 shrink-0 text-signal-deep" strokeWidth={2.5} />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
 
       <div className="container-x grid gap-12 py-16 lg:grid-cols-[1.2fr_1fr]">
         <section aria-labelledby="features">
