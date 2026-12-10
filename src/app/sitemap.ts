@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     { url: `${site.url}/services/ai-chatbots`, lastModified: updated.services, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${site.url}/services/ai-agents`, lastModified: updated.services, changeFrequency: "monthly", priority: 0.9 },
     { url: `${site.url}/privacy`, lastModified: updated.privacy, changeFrequency: "yearly", priority: 0.2 },
   ];
 }
