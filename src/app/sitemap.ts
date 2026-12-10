@@ -6,6 +6,7 @@ import { site } from "@/content/site";
 const updated = {
   home: "2026-12-09",
   work: "2026-12-09",
+  services: "2026-12-10",
   privacy: "2026-12-09",
 };
 
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    { url: `${site.url}/services/ai-chatbots`, lastModified: updated.services, changeFrequency: "monthly", priority: 0.9 },
     { url: `${site.url}/privacy`, lastModified: updated.privacy, changeFrequency: "yearly", priority: 0.2 },
   ];
 }
