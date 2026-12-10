@@ -273,6 +273,10 @@ export default function AiAgentsPage() {
             <span className="font-medium text-ink">My honest advice: </span>
             {c.compare.verdict}
           </p>
+          <Link href="/guides/chatbot-vs-ai-agent" className="mt-4 inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline">
+            Read the guide: chatbot vs AI agent, which does your business need?
+            <ArrowUpRight aria-hidden className="size-4" />
+          </Link>
         </div>
       </section>
 

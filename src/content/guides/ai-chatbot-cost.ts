@@ -9,16 +9,9 @@
  * (3000 × 0.25 + 300 × 2.00) / 1e6 = $0.00135 per message → $0.0054 per conversation → $5.40 per 1,000.
  */
 
-export type Block =
-  | { type: "p"; text: string }
-  | { type: "list"; items: readonly string[] }
-  | { type: "table"; head: readonly string[]; rows: readonly (readonly string[])[]; caption?: string }
-  | { type: "packages" }
-  | { type: "cta"; text: string; href: string; label: string };
+import type { Guide } from "./types";
 
-export type Section = { id: string; h2: string; blocks: readonly Block[] };
-
-export const chatbotCostGuide = {
+export const chatbotCostGuide: Guide = {
   slug: "ai-chatbot-cost",
   published: "2026-12-10",
   updated: "2026-12-10",
@@ -29,6 +22,7 @@ export const chatbotCostGuide = {
       "Real 2026 AI chatbot prices for small businesses: subscriptions, pay-per-resolution, freelancer and agency builds, plus what it costs to run each month.",
   },
   title: "How much does an AI chatbot cost in 2026?",
+  ogPoints: ["Subscriptions vs custom builds", "Monthly running costs", "Hidden fees"],
   answer:
     "For a small business, an AI chatbot costs about $25–$150 a month on a subscription platform, $450–$2,500 one-time for a custom build from a freelancer, or $5,000 and up from an agency. Once built, a custom chatbot usually costs under $30 a month to run in AI and hosting fees.",
 
@@ -81,7 +75,7 @@ export const chatbotCostGuide = {
           type: "p",
           text: "The more of these you need, and the messier your documents are, the higher the price. Here's how my packages map to that work:",
         },
-        { type: "packages" },
+        { type: "packages", offer: "chatbots" },
       ],
     },
     {
@@ -168,7 +162,7 @@ export const chatbotCostGuide = {
         { type: "cta", text: "See the full side-by-side comparison and live demo on the", href: "/services/ai-chatbots", label: "AI chatbots page" },
       ],
     },
-  ] satisfies readonly Section[],
+  ],
 
   faq: {
     eyebrow: "Questions",
@@ -208,4 +202,14 @@ export const chatbotCostGuide = {
     { label: "DEV Community: AI chatbot pricing in 2026", href: "https://dev.to/jahanzaibai/ai-chatbot-pricing-in-2026-what-you-will-actually-pay-after-109-builds-40ki" },
     { label: "DEV Community: Custom AI chatbot vs off-the-shelf costs", href: "https://dev.to/jahanzaibai/custom-ai-chatbot-vs-off-the-shelf-what-does-an-ai-chatbot-actually-cost-in-2026-4203" },
   ],
-} as const;
+  related: [
+    { label: "AI chatbots: packages and live demo", href: "/services/ai-chatbots" },
+    { label: "How to stop an AI chatbot from making things up", href: "/guides/stop-chatbot-hallucinations" },
+    { label: "Chatbot vs AI agent: which does your business need?", href: "/guides/chatbot-vs-ai-agent" },
+  ],
+  cta: {
+    title: "Want an exact price for your chatbot?",
+    sub: "Tell me what customers ask and where your answers live. You'll get a fixed quote and an estimate of the monthly running cost.",
+    button: "Get a fixed quote",
+  },
+};

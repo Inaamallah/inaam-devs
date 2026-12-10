@@ -146,7 +146,7 @@ export const projects: Project[] = [
     limits: [
       "Demo store with sample products and mock checkout. No real payments.",
       "The free hosting sleeps when idle, so the first load can take 30–60 seconds.",
-      "Keyword search, not semantic search: it can return near misses and needs a minimum word length to ignore single letters.",
+      "Keyword search, not semantic search: when nothing matches the budget, it can return near misses.",
     ],
     tech: ["Python", "LangChain Core", "Groq", "SQLite", "Streamlit"],
     links: [
@@ -207,7 +207,7 @@ export const projects: Project[] = [
         "Price limits held every time: all 4 questions with a limit (“under $50”, “below $200” and so on) returned only products within budget.",
         "8 of 10 questions returned products. “webcam” and “monitor below $200” correctly returned nothing, because the catalogue has no webcams or monitors.",
         "Near misses: “wireless mouse under $50” returned wireless headphones, and “bluetooth speaker under $40” returned earbuds, because no mouse or speaker fits those budgets. The agent then has to tell the customer the exact item isn’t available.",
-        "One-letter words match too much: the “c” in “usb-c charger” matched unrelated items, so a soccer ball appeared in the results. A minimum word length would fix it.",
+        "Found and fixed: one-letter words matched too much. The “c” in “usb-c charger” pulled in unrelated items, including a soccer ball. The search now ignores single letters, and “usb-c charger” returns only the 2 USB-C products.",
       ],
     },
     forBusiness:

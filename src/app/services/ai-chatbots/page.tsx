@@ -227,6 +227,10 @@ export default function AiChatbotsPage() {
               Read the BU InfoBot case study
               <ArrowUpRight aria-hidden className="size-4" />
             </Link>
+            <Link href="/guides/stop-chatbot-hallucinations" className="mt-3 ml-0 flex items-center gap-1.5 font-medium underline-offset-4 hover:underline sm:ml-6 sm:inline-flex">
+              How to stop a chatbot from making things up
+              <ArrowUpRight aria-hidden className="size-4" />
+            </Link>
           </div>
           <ul className="mt-5 grid gap-3 md:grid-cols-2">
             {c.proof.more.map((m) => (

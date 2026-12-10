@@ -30,7 +30,7 @@ export const chatbotPage = {
       {
         name: "Clinics and healthcare",
         text: "Answers questions about services, timings, prices and preparation, takes booking requests, and passes anything medical to your staff.",
-        proof: { label: "Try the clinic demo", href: "#demo" },
+        proof: { label: "AI chatbot for clinics", href: "/solutions/ai-chatbot-for-clinics" },
       },
       {
         name: "Real estate",

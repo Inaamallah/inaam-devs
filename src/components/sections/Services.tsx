@@ -15,10 +15,12 @@ const serviceForOffer: Record<Offer["id"], string> = {
   websites: "Custom website design",
 };
 
-/** Offers that have their own detail page. Add agents/software/websites here as those pages ship. */
+/** Each offer's detail page. */
 const pageForOffer: Partial<Record<Offer["id"], { href: string; label: string }>> = {
   chatbots: { href: "/services/ai-chatbots", label: "Everything about AI chatbots" },
   agents: { href: "/services/ai-agents", label: "Everything about AI agents" },
+  software: { href: "/services/ai-software", label: "Everything about AI software" },
+  websites: { href: "/services/websites", label: "Everything about websites" },
 };
 
 const iconForOffer = { chatbots: MessagesSquare, agents: Bot, software: CodeXml, websites: Globe } satisfies Record<Offer["id"], unknown>;

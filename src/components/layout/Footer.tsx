@@ -37,6 +37,21 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/services/ai-software" className="hover:text-signal">
+                AI software
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/websites" className="hover:text-signal">
+                Websites
+              </Link>
+            </li>
+            <li>
+              <Link href="/solutions/ai-chatbot-for-clinics" className="hover:text-signal">
+                Clinic chatbots
+              </Link>
+            </li>
+            <li>
               <Link href="/guides" className="hover:text-signal">
                 Guides
               </Link>
