@@ -37,7 +37,7 @@ const NODES = [
   { icon: Bell, label: "Route" },
 ];
 
-const tierStyle = { hot: "bg-signal text-ink", warm: "bg-[#f3c98b] text-ink", cold: "bg-white/15 text-fog" };
+const tierStyle = { hot: "bg-signal text-night", warm: "bg-[#f3c98b] text-night", cold: "bg-white/15 text-fog" };
 
 export function LeadAgentDemo() {
   const [text, setText] = useState<string>(leadPresets[0].text);
@@ -115,7 +115,7 @@ export function LeadAgentDemo() {
           type="button"
           onClick={run}
           disabled={busy || text.trim().length < 4}
-          className="mt-3 min-h-11 rounded-full bg-signal px-5 text-sm font-medium text-ink transition-opacity disabled:opacity-50"
+          className="mt-3 min-h-11 rounded-full bg-signal px-5 text-sm font-medium text-night transition-opacity disabled:opacity-50"
         >
           {busy ? "Agent running…" : "Run the agent"}
         </button>

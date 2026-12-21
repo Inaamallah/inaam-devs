@@ -22,14 +22,14 @@ export default async function Image() {
             <span style={{ color: "#a4a29b" }}>· by {site.name}</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 70, lineHeight: 1.05, letterSpacing: -2, maxWidth: 720 }}>
-            <span>AI agents and chatbots</span>
-            <span style={{ color: "#c8f03c" }}>that do the work,</span>
-            <span style={{ color: "#a4a29b" }}>not just the talking.</span>
+            <span>Turn missed calls</span>
+            <span style={{ color: "#c8f03c" }}>and slow replies</span>
+            <span style={{ color: "#a4a29b" }}>into booked customers.</span>
           </div>
           <div style={{ display: "flex", gap: 28, fontSize: 22, color: "#a4a29b" }}>
             <span>Chatbots</span>
             <span>AI agents</span>
-            <span>AI software</span>
+            <span>Voice agents</span>
             <span>Websites</span>
             <span style={{ color: "#c8f03c" }}>Live demos inside</span>
           </div>

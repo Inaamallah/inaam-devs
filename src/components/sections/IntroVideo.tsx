@@ -27,7 +27,7 @@ export function IntroVideo() {
           <p className="max-w-sm text-ink-2">{video.sub}</p>
         </div>
 
-        <div data-reveal className="relative mt-8 overflow-hidden rounded-[1.6rem] border border-ink/10 bg-night shadow-[0_30px_80px_-40px_rgb(18_18_20/0.6)]">
+        <div data-reveal className="relative mt-8 overflow-hidden rounded-[1.6rem] border border-white/10 bg-night shadow-[0_30px_80px_-40px_rgb(0_0_0/0.8)]">
           <video
             ref={ref}
             className="aspect-video w-full"
@@ -47,8 +47,8 @@ export function IntroVideo() {
               className="group absolute inset-0 grid place-items-center bg-gradient-to-t from-night/50 via-transparent to-transparent"
               aria-label={`Play the ${video.durationLabel} intro video`}
             >
-              <span className="flex items-center gap-3 rounded-full bg-signal py-3 pr-6 pl-3 text-ink shadow-xl transition-transform duration-300 group-hover:scale-105">
-                <span className="grid size-10 place-items-center rounded-full bg-ink text-signal">
+              <span className="flex items-center gap-3 rounded-full bg-signal py-3 pr-6 pl-3 text-night shadow-xl transition-transform duration-300 group-hover:scale-105">
+                <span className="grid size-10 place-items-center rounded-full bg-night text-signal">
                   <Play aria-hidden className="size-4 translate-x-px fill-current" />
                 </span>
                 <span className="font-medium">Watch the intro</span>

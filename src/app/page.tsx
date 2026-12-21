@@ -25,7 +25,7 @@ export default function Home() {
       <Demos />
       <Services />
       <Projects />
-      <CtaBand title="Got a process that eats your team's day?" sub="Tell me about it. You'll get honest thoughts on whether AI is the right fix, even if it isn't." cta="Let's automate it" />
+      <CtaBand title="Losing leads to slow replies or missed calls?" sub="Tell me how customers reach you today. You'll get honest thoughts on whether AI is the right fix, even if it isn't." cta="Let's fix it" />
       <Process />
       <Why />
       <About />

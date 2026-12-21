@@ -18,7 +18,7 @@ export const chatbotPage = {
     eyebrow: "Service · AI chatbots",
     title: "AI chatbots that answer from your own content",
     answer:
-      "I build custom AI chatbots for small businesses that answer customers and staff from your own website, documents and policies, show the source of each answer, and hand the conversation to a person when they aren't sure. Builds start at $450 as a one-time, fixed price, and you own the code.",
+      "I build custom AI chatbots for small businesses that answer customers instantly, day and night, so fewer enquiries are lost and your team handles fewer repeat questions. They answer from your own website, documents and policies, show the source of each answer, and hand the conversation to a person when they aren't sure. Builds start at $450 as a one-time, fixed price, and you own the code.",
     facts: ["Live in 1–2 weeks", "From $450, one-time", "You own the code and data", "Tested before launch"],
   },
 

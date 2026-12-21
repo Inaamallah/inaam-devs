@@ -156,7 +156,7 @@ export function VoiceDemo() {
           onClick={state === "recording" ? stop : state === "speaking" ? stopSpeaking : start}
           aria-label={label}
           className={`relative mt-8 grid size-28 place-items-center rounded-full transition-transform duration-300 active:scale-95 disabled:opacity-50 ${
-            state === "recording" ? "bg-[#ff6b5b] text-ink" : "bg-signal text-ink"
+            state === "recording" ? "bg-[#ff6b5b] text-night" : "bg-signal text-night"
           }`}
         >
           {state === "recording" && <span aria-hidden className="absolute inset-0 animate-ping rounded-full bg-[#ff6b5b]/40 motion-reduce:animate-none" />}

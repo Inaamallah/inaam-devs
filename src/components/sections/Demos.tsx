@@ -110,7 +110,7 @@ export function Demos() {
                 onKeyDown={(e) => onTabKey(e, i)}
                 onClick={() => select(d.id)}
                 className={`flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm transition-colors duration-300 ${
-                  selected ? "border-signal bg-signal text-ink" : "border-white/15 text-fog-2 hover:border-white/40 hover:text-fog"
+                  selected ? "border-signal bg-signal text-night" : "border-white/15 text-fog-2 hover:border-white/40 hover:text-fog"
                 }`}
               >
                 <Icon aria-hidden className="size-4" />

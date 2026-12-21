@@ -182,7 +182,7 @@ export function GuideArticle({ g }: { g: Guide }) {
             </p>
 
             {/* Answer-first block: the part search engines and AI assistants quote */}
-            <div className="mt-8 rounded-2xl border border-signal-deep/30 bg-signal/15 p-5 md:p-6">
+            <div className="mt-8 rounded-2xl border border-signal/30 bg-signal/10 p-5 md:p-6">
               <p className="eyebrow mb-2 text-signal-deep">Short answer</p>
               <p className="text-lg leading-relaxed">{g.answer}</p>
             </div>

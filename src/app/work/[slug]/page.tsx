@@ -220,7 +220,7 @@ export default async function CaseStudy(props: PageProps<"/work/[slug]">) {
               ))}
             </ul>
           </section>
-          <section aria-labelledby="for-you" className="rounded-2xl bg-signal/40 p-5">
+          <section aria-labelledby="for-you" className="rounded-2xl border border-signal/30 bg-signal/10 p-5">
             <h2 id="for-you" className="font-medium">
               What this means for your business
             </h2>
