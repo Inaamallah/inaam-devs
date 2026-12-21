@@ -202,7 +202,7 @@ export function KnowledgeDemo() {
               placeholder="e.g. How much can I expense for a client dinner?"
               className="min-h-11 flex-1 rounded-full border border-white/10 bg-night px-4 text-[0.95rem] text-fog placeholder:text-fog-2/70 focus:border-signal focus:outline-none"
             />
-            <button type="submit" disabled={busy || q.trim().length < 3} className="min-h-11 rounded-full bg-signal px-5 text-sm font-medium text-ink disabled:opacity-40">
+            <button type="submit" disabled={busy || q.trim().length < 3} className="min-h-11 rounded-full bg-signal px-5 text-sm font-medium text-night disabled:opacity-40">
               Ask
             </button>
           </form>

@@ -85,7 +85,7 @@ export function Header() {
           }`}
         >
           <Link href="/" className="flex items-center gap-2.5 py-2" aria-label={`${site.brand}, home`}>
-            <LogoMark className="size-8 shrink-0" />
+            <LogoMark variant="signal" className="size-8 shrink-0" />
             <span className="leading-tight">
               <Wordmark className="block text-[0.95rem] font-semibold" />
               <span className="hidden font-mono text-[0.65rem] tracking-wide text-ink-2 uppercase sm:block">AI · Software · Websites</span>

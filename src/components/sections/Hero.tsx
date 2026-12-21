@@ -35,7 +35,7 @@ export function Hero() {
             })()}
           </p>
 
-          <h1 id="hero-title" data-enter style={delay("0.05s")} className="display text-[3.1rem] leading-[0.95] xs:text-[3.6rem] sm:text-7xl xl:text-[5.6rem]">
+          <h1 id="hero-title" data-enter style={delay("0.05s")} className="display text-[3.1rem] leading-[0.95] xs:text-[3.6rem] sm:text-7xl xl:text-[4.7rem]">
             {hero.headline[0]} <span className="italic">{hero.headline[1]}</span>{" "}
             <span className="text-ink-2">{hero.headline[2]}</span>
           </h1>

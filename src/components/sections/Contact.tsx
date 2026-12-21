@@ -45,7 +45,7 @@ export function Contact() {
                   {...(c.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="group flex items-center gap-4 rounded-2xl border border-line bg-paper p-4 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-ink/40"
                 >
-                  <span className="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-signal">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-full bg-signal text-night">
                     <c.icon className="size-5" aria-hidden />
                   </span>
                   <span className="min-w-0 flex-1">

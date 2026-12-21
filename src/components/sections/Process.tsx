@@ -42,15 +42,15 @@ export function Process() {
 
         <ol data-steps className="relative">
           <span aria-hidden className="absolute top-2 bottom-2 left-[1.15rem] w-px bg-line" />
-          <span aria-hidden data-progress className="absolute top-2 bottom-2 left-[1.15rem] w-px origin-top bg-ink" />
+          <span aria-hidden data-progress className="absolute top-2 bottom-2 left-[1.15rem] w-px origin-top bg-signal" />
           {process.steps.map((s, i) => (
             <li key={s.name} data-step style={{ ["--lit" as string]: 0 }} className="relative grid grid-cols-[2.3rem_1fr] gap-5 pb-10 last:pb-0">
               <span
                 className="relative z-10 grid size-[2.3rem] place-items-center rounded-full border font-mono text-xs transition-colors"
                 style={{
-                  background: "color-mix(in srgb, var(--color-ink) calc(var(--lit) * 100%), var(--color-paper))",
-                  color: "color-mix(in srgb, var(--color-signal) calc(var(--lit) * 100%), var(--color-ink-2))",
-                  borderColor: "color-mix(in srgb, var(--color-ink) calc(var(--lit) * 100%), rgb(18 18 20 / 0.15))",
+                  background: "color-mix(in srgb, var(--color-signal) calc(var(--lit) * 100%), var(--color-paper))",
+                  color: "color-mix(in srgb, var(--color-night) calc(var(--lit) * 100%), var(--color-ink-2))",
+                  borderColor: "color-mix(in srgb, var(--color-signal) calc(var(--lit) * 100%), rgb(255 255 255 / 0.18))",
                 }}
               >
                 {String(i + 1).padStart(2, "0")}
@@ -58,7 +58,7 @@ export function Process() {
               <div className="pt-1">
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <h3 className="text-xl font-semibold tracking-tight">{s.name}</h3>
-                  <span className="rounded-full bg-signal/60 px-2.5 py-0.5 font-mono text-[0.68rem] text-ink">{s.tag}</span>
+                  <span className="rounded-full bg-signal/15 px-2.5 py-0.5 font-mono text-[0.68rem] text-signal">{s.tag}</span>
                 </div>
                 <p className="mt-2 max-w-md leading-relaxed text-ink-2">{s.text}</p>
               </div>

@@ -60,8 +60,8 @@ export function HeroAgentRun() {
 
   return (
     <figure ref={root} className="relative mx-auto w-full max-w-[32rem]">
-      <div aria-hidden className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-white/70 via-white/20 to-transparent" />
-      <div className="relative overflow-hidden rounded-[1.6rem] border border-ink/10 bg-night text-fog shadow-[0_30px_80px_-30px_rgb(18_18_20/0.55)]">
+      <div aria-hidden className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-signal/20 via-white/5 to-transparent" />
+      <div className="relative overflow-hidden rounded-[1.6rem] border border-white/10 bg-night text-fog shadow-[0_30px_80px_-30px_rgb(0_0_0/0.8)]">
         <div className="flex items-center justify-between border-b border-night-line px-5 py-3.5">
           <div className="flex items-center gap-2">
             <span className="size-2.5 rounded-full bg-white/15" />
@@ -92,7 +92,7 @@ export function HeroAgentRun() {
                     <p className="font-mono text-[0.72rem] text-signal">{tool}()</p>
                     <p className="truncate text-[0.8rem] text-fog-2">{out}</p>
                   </div>
-                  <span data-check className="grid size-5 place-items-center rounded-full bg-signal text-ink">
+                  <span data-check className="grid size-5 place-items-center rounded-full bg-signal text-night">
                     <Check aria-hidden className="size-3" strokeWidth={3} />
                   </span>
                 </div>
@@ -107,7 +107,7 @@ export function HeroAgentRun() {
           </div>
 
           <div data-reply className="flex items-start justify-end gap-3">
-            <div className="rounded-2xl rounded-tr-sm bg-signal px-4 py-3 text-[0.92rem] leading-snug text-ink">
+            <div className="rounded-2xl rounded-tr-sm bg-signal px-4 py-3 text-[0.92rem] leading-snug text-night">
               Yes! Thursday at 18:30 for 3 is free. Shall I book it under your name?
             </div>
             <span className="grid size-8 shrink-0 place-items-center rounded-full bg-white/10">

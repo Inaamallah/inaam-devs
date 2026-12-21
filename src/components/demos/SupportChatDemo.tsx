@@ -70,7 +70,7 @@ export function SupportChatDemo() {
             <div className={`max-w-[85%] ${m.role === "user" ? "" : "space-y-2"}`}>
               <p
                 className={`rounded-2xl px-4 py-2.5 text-[0.93rem] leading-relaxed ${
-                  m.role === "user" ? "rounded-br-sm bg-signal text-ink" : "rounded-bl-sm bg-white/[0.07] text-fog"
+                  m.role === "user" ? "rounded-br-sm bg-signal text-night" : "rounded-bl-sm bg-white/[0.07] text-fog"
                 }`}
               >
                 {m.content}
@@ -139,7 +139,7 @@ export function SupportChatDemo() {
           <button
             type="submit"
             disabled={busy || !input.trim()}
-            className="grid size-11 shrink-0 place-items-center rounded-full bg-signal text-ink transition-opacity disabled:opacity-40"
+            className="grid size-11 shrink-0 place-items-center rounded-full bg-signal text-night transition-opacity disabled:opacity-40"
             aria-label="Send"
           >
             <ArrowUp aria-hidden className="size-5" />

@@ -190,7 +190,7 @@ export function PackageCard({ pkg, offer, highlighted = false }: { pkg: Package;
       />
       <div className="relative flex items-start justify-between gap-3">
         <h4 className="text-xl font-semibold tracking-tight">{pkg.name}</h4>
-        {pkg.popular && <span className="rounded-full bg-signal px-2.5 py-1 font-mono text-[0.65rem] tracking-wide text-ink uppercase">Recommended start</span>}
+        {pkg.popular && <span className="rounded-full bg-signal px-2.5 py-1 font-mono text-[0.65rem] tracking-wide text-night uppercase">Recommended start</span>}
       </div>
       <p className={`relative mt-2 text-sm leading-relaxed ${dark ? "text-fog-2" : "text-ink-2"}`}>{pkg.idealFor}</p>
 
