@@ -24,13 +24,13 @@ export const site = {
   location: "Karachi, Pakistan",
   timezone: "PKT (GMT+5)",
   description:
-    "Inaam builds custom AI agents, chatbots, AI software and websites for small businesses and startups: assistants that answer customers, qualify leads and run repetitive workflows, and fast websites that turn visitors into enquiries.",
+    "Inaam builds custom AI chatbots, voice agents, AI software and websites for small businesses and startups: assistants that capture more leads, answer customers and calls after hours, follow up in minutes and take repetitive work off your team.",
   /** Short form for the meta description (Google shows ~155 characters). */
   metaDescription:
-    "Custom AI chatbots and agents that answer from your documents, qualify leads and update your tools. Fixed-price builds from $450. Try the live demos.",
+    "AI chatbots and voice agents that capture more leads, answer customers after hours and follow up in minutes. Fixed-price builds from $450. Try the demos.",
   /** One plain sentence that defines the business: shown under the hero headline and quoted by search and AI answers. */
   definition:
-    "InaamDevs is Inaamallah Sarfraz's AI development practice in Karachi, Pakistan, building custom AI chatbots, AI agents and websites for small businesses and startups worldwide.",
+    "InaamDevs is Inaamallah Sarfraz's AI development practice in Karachi, Pakistan, building custom AI chatbots, AI agents, voice agents and websites that help small businesses and startups worldwide capture more leads and answer customers around the clock.",
   replyPromise: "I reply to every enquiry within 24 hours.",
   contact: {
     email: "inaam@inaamdevs.tech",

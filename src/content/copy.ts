@@ -5,8 +5,8 @@
 
 export const hero = {
   eyebrow: "Inaam · AI & Web Developer",
-  headline: ["AI agents and chatbots", "that do the work,", "not just the talking."],
-  sub: "I build custom AI assistants that answer your customers, qualify your leads and run your repetitive workflows, plus the AI software and fast websites around them. Everything plugs into the tools you already use and is tested before it goes live.",
+  headline: ["Turn missed calls", "and slow replies", "into booked customers."],
+  sub: "AI chatbots, voice agents and automations that capture more leads, answer customers after hours and give your team their time back. Built for small businesses, connected to the tools you already use and tested before launch.",
   primary: { label: "Discuss your project", href: "#contact" },
   secondary: { label: "Try a live demo", href: "#demos" },
   proof: [
@@ -36,26 +36,26 @@ export const video = {
 } as const;
 
 export const problems = {
-  eyebrow: "The problem",
-  title: "Where small teams quietly lose hours",
-  sub: "Most businesses don't need \"more AI\". They need a few annoying jobs handled reliably. These are the ones I get asked about most.",
+  eyebrow: "What you get",
+  title: "Where small businesses lose customers and hours, and what changes",
+  sub: "Most businesses don't need \"more AI\". They need a few leaks plugged: missed calls, slow replies and repetitive work. Here is what each fix changes for you.",
   items: [
     {
-      problem: "Your team answers the same customer questions all day.",
-      solution: "A support chatbot trained on your FAQs, policies and product information.",
-      benefit: "Staff deal with the conversations that need a person.",
-      kind: "chatbot",
-    },
-    {
-      problem: "Leads go cold because nobody follows up fast enough.",
-      solution: "A lead qualification agent that replies at once, asks the right questions and hands hot leads to you.",
-      benefit: "Every enquiry gets a same-minute response.",
+      problem: "Calls and messages go unanswered after hours.",
+      solution: "A voice agent for calls and a website or WhatsApp assistant that pick up around the clock, answer routine questions and take booking requests.",
+      benefit: "Customers who reach you at night get an answer, instead of calling your competitor.",
       kind: "agent",
     },
     {
-      problem: "Customers can't get answers outside business hours.",
-      solution: "A website or WhatsApp assistant that works around the clock and books or escalates when needed.",
-      benefit: "Enquiries that arrive at night don't wait until the morning.",
+      problem: "Leads go cold because nobody follows up fast enough.",
+      solution: "A lead qualification agent that replies at once, asks the right questions, logs the lead in your CRM and hands hot leads to you.",
+      benefit: "Every enquiry gets a same-minute response, so more of them become conversations.",
+      kind: "agent",
+    },
+    {
+      problem: "Your team answers the same customer questions all day.",
+      solution: "A support chatbot trained on your FAQs, policies and product information.",
+      benefit: "Your team's day goes to the conversations that need a person.",
       kind: "chatbot",
     },
     {
@@ -67,13 +67,13 @@ export const problems = {
     {
       problem: "Manual copy-paste between tools slows everything down.",
       solution: "A workflow agent that reads, decides and updates your CRM, sheets and inbox for you.",
-      benefit: "Fewer manual steps and fewer copy-paste mistakes.",
+      benefit: "Fewer manual steps, fewer copy-paste mistakes and hours back every week.",
       kind: "agent",
     },
     {
       problem: "Your website looks fine but doesn't bring in enquiries.",
       solution: "A fast, mobile-first website built around one clear next step, with an AI assistant on it if you want one.",
-      benefit: "Visitors understand what you do and how to reach you within seconds.",
+      benefit: "Visitors understand what you do and how to reach you within seconds, and enquiries reach you at any hour.",
       kind: "website",
     },
     {
@@ -85,7 +85,7 @@ export const problems = {
     {
       problem: "You tried a chatbot once and it made things up.",
       solution: "Grounded answers, source citations and a safe \"I'll pass this to the team\" reply when the bot isn't sure.",
-      benefit: "A bot you can put in front of customers.",
+      benefit: "A bot you can put in front of customers without worrying what it will say.",
       kind: "chatbot",
     },
   ],
@@ -120,18 +120,18 @@ export const SHOW_PRICES = true;
 
 export const services: { eyebrow: string; title: string; sub: string; offers: Offer[]; terms: string[]; care: { title: string; price: string; text: string } } = {
   eyebrow: "Services",
-  title: "Four services, one standard",
-  sub: "A chatbot talks to people. An agent takes action. Custom software and websites are the systems around them. Many businesses start with one and add the rest later. Website and software projects are quoted after a free call, because scope varies the most.",
+  title: "Four ways I help you win and keep customers",
+  sub: "A chatbot answers people. An agent, including a voice agent on the phone, takes action. Custom software and websites are the systems around them. Many businesses start with one and add the rest later. Website and software projects are quoted after a free call, because scope varies the most.",
   offers: [
     {
       id: "chatbots",
       label: "AI Chatbots",
-      title: "Chatbots that answer from your knowledge",
-      what: "A chatbot holds conversations with customers or staff. Mine answer from your own content, such as your website, FAQs, PDFs and policies, rather than from the model's general knowledge, and they show where each answer came from.",
+      title: "Answer customers instantly, day and night",
+      what: "A chatbot answers customers and staff the moment they ask, so fewer enquiries are lost and your team handles fewer repeat questions. It holds conversations with customers or staff. Mine answer from your own content, such as your website, FAQs, PDFs and policies, rather than from the model's general knowledge, and they show where each answer came from.",
       canDo: [
-        "Answer customer questions on your website or WhatsApp",
+        "Answer customer questions on your website or WhatsApp, day and night",
         "Search company documents and cite the exact source",
-        "Capture enquiries and booking requests",
+        "Capture more leads and booking requests, even after hours",
         "Hand the conversation to a human when it isn't sure",
       ],
       packages: [
@@ -195,10 +195,11 @@ export const services: { eyebrow: string; title: string; sub: string; offers: Of
     {
       id: "agents",
       label: "AI Agents",
-      title: "Agents that carry out multi-step work",
-      what: "An AI agent doesn't just reply. It reads a situation, decides what to do, and uses your tools to do it: it updates the CRM, sends the follow-up and notifies the right person. You set the rules and the points where a human must approve.",
+      title: "Capture more leads and answer every call",
+      what: "An AI agent follows up every lead, books appointments and handles routine calls with a voice agent, so nothing waits until morning. It doesn't just reply. It reads a situation, decides what to do, and uses your tools to do it: it updates the CRM, sends the follow-up and notifies the right person. You set the rules and the points where a human must approve.",
       canDo: [
-        "Qualify inbound leads and route them",
+        "Qualify inbound leads in a minute and route them to you",
+        "Answer routine phone calls and handle off-hours calling with a voice agent",
         "Draft and send follow-ups for your approval",
         "Move data between email, CRM and spreadsheets",
         "Research companies and summarise findings",
@@ -242,16 +243,33 @@ export const services: { eyebrow: string; title: string; sub: string; offers: Of
           cta: "Automate my workflow",
         },
         {
+          id: "voice-agent",
+          name: "Voice Agent for Calls",
+          price: "Custom quote",
+          priceNote: "after a discovery call",
+          timeline: "Scoped together",
+          idealFor: "Businesses that miss calls after hours or spend staff time on routine phone questions.",
+          solves: "Missed calls and callers who hang up instead of leaving a message.",
+          features: [
+            "Answers routine calls from your own information",
+            "Takes booking requests and messages, and passes urgent calls to a person",
+            "Works on a real phone number through a telephony provider",
+            "Tested on realistic call scripts before launch",
+          ],
+          deliverables: ["Deployed voice agent", "Call scripts and test results", "Documentation and handover call"],
+          integrations: "A telephony provider and phone number, your calendar or booking tool, your CRM or a Google Sheet.",
+          cta: "Discuss a voice agent",
+        },
+        {
           id: "advanced-agents",
           name: "Advanced AI Agent Systems",
           price: "Custom quote",
           priceNote: "after a discovery call",
           timeline: "Scoped together",
-          idealFor: "Companies with complex processes, several agents, or voice.",
+          idealFor: "Companies with complex processes, several agents or long-running tasks.",
           solves: "End-to-end processes that need planning, memory and many tools.",
           features: [
             "Multi-agent systems (LangGraph)",
-            "Voice agents for calls",
             "Long-running tasks with memory",
             "Evaluation suite to measure quality over time",
           ],
@@ -264,8 +282,8 @@ export const services: { eyebrow: string; title: string; sub: string; offers: Of
     {
       id: "software",
       label: "AI Software",
-      title: "Custom software with AI at its core",
-      what: "When a chatbot or a single agent isn't enough, I build the whole application: a web app, internal tool or API, with AI where it saves the most time. Python and FastAPI on the back end, React and Next.js on the front, deployed to your accounts.",
+      title: "Software that fits how you work",
+      what: "One tool built around your process saves the hours you lose to workarounds. When a chatbot or a single agent isn't enough, I build the whole application: a web app, internal tool or API, with AI where it saves the most time. Python and FastAPI on the back end, React and Next.js on the front, deployed to your accounts.",
       canDo: [
         "Internal tools and dashboards for your team",
         "Document processing: read, extract, check and file",
@@ -315,7 +333,7 @@ export const services: { eyebrow: string; title: string; sub: string; offers: Of
     {
       id: "websites",
       label: "Websites",
-      title: "Websites that turn visitors into enquiries",
+      title: "A website that brings in enquiries",
       what: "A fast, mobile-first website that says what you do in seconds and makes contacting you effortless. Designed and built by me in Next.js, like the site you're on now, with an AI chatbot available as an add-on.",
       canDo: [
         "A clear message and one obvious next step",
@@ -382,6 +400,7 @@ export const intents = [
   { label: "Customers keep asking the same questions", offer: "chatbots", pkg: "website-chatbot" },
   { label: "My team can't find answers in our documents", offer: "chatbots", pkg: "knowledge-assistant" },
   { label: "I want one repetitive task off my plate", offer: "agents", pkg: "agent-starter" },
+  { label: "We miss calls and messages after hours", offer: "agents", pkg: "voice-agent" },
   { label: "Leads and follow-ups slip through the cracks", offer: "agents", pkg: "automation-agent" },
   { label: "I need a tool built around how we work", offer: "software", pkg: "ai-tool" },
   { label: "My website doesn't bring in enquiries", offer: "websites", pkg: "business-website" },
@@ -486,7 +505,7 @@ export const faq = {
 
 export const contactCopy = {
   eyebrow: "Contact",
-  title: "Tell me where your business loses time.",
+  title: "Tell me where your business loses customers.",
   sub: "Share a few details and I'll reply within 24 hours with initial thoughts and, if it's a fit, a time for a free 30-minute discovery call. No sales pitch.",
   services: [
     "AI Chatbot",

@@ -16,9 +16,9 @@ export const agentPage = {
 
   hero: {
     eyebrow: "Service · AI agents",
-    title: "AI agents that do the work, not just the talking",
+    title: "AI agents that follow up every lead and answer every call",
     answer:
-      "I build custom AI agents for small businesses that read an enquiry, email or form, decide what to do, and do it in your tools: update the CRM, draft the follow-up and notify the right person. You set the rules and approve anything important before it goes out. Builds start at $800 as a one-time, fixed price.",
+      "I build custom AI agents and voice agents for small businesses so fewer leads go cold and fewer calls go unanswered. An agent reads an enquiry, email or form, decides what to do, and does it in your tools: it updates the CRM, drafts the follow-up and notifies the right person. You set the rules and approve anything important before it goes out. Builds start at $800 as a one-time, fixed price.",
     facts: ["Live in about 2 weeks", "From $800, one-time", "You approve before it acts", "You own the code"],
   },
 
@@ -42,6 +42,11 @@ export const agentPage = {
     title: "The repetitive work agents handle well",
     sub: "Agents are most reliable on specific, repeatable jobs with clear rules. These are the ones small businesses ask for most.",
     items: [
+      {
+        name: "Voice agent for calls outside business hours",
+        text: "Answers routine phone calls from your own information, takes booking requests and messages, and passes urgent calls to a person, so callers don't reach voicemail. Built to order on a real phone number through a telephony provider and scoped together.",
+        proof: { label: "Try the voice demo", href: "/#demos" },
+      },
       {
         name: "Lead follow-up",
         text: "Reads every new enquiry, pulls out the budget, timeline and need, scores it with your rules, logs it in the CRM and drafts a reply, so no lead waits until Monday.",
@@ -147,6 +152,10 @@ export const agentPage = {
       {
         q: "Will the agent send things without my approval?",
         a: "Not unless you want it to. By default, anything that leaves your business, like an email or message, waits for your approval. You can remove that step later for tasks you trust it with.",
+      },
+      {
+        q: "Can you build a voice agent that answers my phone calls?",
+        a: "Yes. A voice agent answers routine calls from your own information, takes booking requests and messages, and hands urgent calls to a person. It runs on a real phone number through a telephony provider, so I scope it together with you. There is a working voice demo on the homepage.",
       },
       {
         q: "Which tools can it connect to?",
